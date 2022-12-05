@@ -4,8 +4,9 @@ Here we plan on documenting as much about the guitar hero controllers as possibl
 
 Bellow is a list of all controllers click on each one for stl's or info. Feel free to open a request for more info on a guitar with the issues tab at the top and we will do our best
 
-* Gibson SG (PS2)
-* Red Gibson SG (PS2)
+
+[test](https://github.com/kizzoknight/GuitarHeroControllers/wiki/Gibson-SG-(PS2))
+* [Red Gibson SG (PS2)](https://github.com/kizzoknight/GuitarHeroControllers/wiki/Gibson-SG-(PS2))
 * X-Plorer (Xbox 360)
 * Kramer (PS2)
 * Les Paul (Wii, Xbox 360, Wii)
