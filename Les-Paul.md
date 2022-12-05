@@ -1,5 +1,5 @@
 # **Les Paul Wii**
 
-## **Les Paul Xbox 360**
+# **Les Paul Xbox 360**
 
-### **Les Paul PS3**
+# **Les Paul PS3**
