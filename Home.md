@@ -17,4 +17,6 @@ Bellow is a list of all controllers click on each one for stl's or info. Feel fr
 * Rock Band 3 Pro Guitar (PS3, Xbox 360, Wii)
 * Rock Band 4 (Xbox One, PS4)
 * The Beatles Guitar (PS3, Xbox 360, Wii)
+* Guitar Hero Live (PS3, PS4, Wii U, Xbox 360, Xbox One, IOS)
+
 
